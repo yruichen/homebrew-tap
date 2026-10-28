@@ -1,8 +1,8 @@
 cask "lino" do
-  version "0.1.1"
-  sha256 "4ba4ded9a8fa1e222b8bda2d5102d3fe025731b5da09eec4c91d1968caa2fcb5"
+  version "0.1.2"
+  sha256 "ea73f9624661683f22260b69b1bf281797b4e3e2655ff8f339b7bad1acaf3245"
 
-  url "https://github.com/yruichen/lino/releases/download/v0.1.1/Lino-v0.1.1-macos-arm64.zip"
+  url "https://github.com/yruichen/lino/releases/download/v0.1.2/Lino-v0.1.2-macos-arm64.zip"
   name "Lino"
   desc "Markdown editor with visual and source editing"
   homepage "https://yruichen.github.io/lino/"
